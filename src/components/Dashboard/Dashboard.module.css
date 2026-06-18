@@ -1,0 +1,67 @@
+.dashboard {
+  flex: 1;
+  padding: 16px;
+  position: relative;
+}
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 400px;
+  color: #999;
+}
+
+.empty p {
+  margin-bottom: 16px;
+  font-size: 16px;
+}
+
+.addBtn {
+  padding: 10px 24px;
+  background: #5470c6;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.addBtn:hover {
+  background: #4361b5;
+}
+
+.gridItem {
+  position: relative;
+}
+
+.dragHandle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  cursor: move;
+  z-index: 10;
+}
+
+.dragHandle:hover {
+  background: rgba(84, 112, 198, 0.15);
+}
+
+.addChartBtn {
+  display: block;
+  margin: 16px auto;
+  padding: 10px 24px;
+  background: #5470c6;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.addChartBtn:hover {
+  background: #4361b5;
+}

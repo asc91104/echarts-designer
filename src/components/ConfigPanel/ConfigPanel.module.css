@@ -1,0 +1,121 @@
+.panel {
+  padding: 16px;
+}
+
+.section {
+  margin-bottom: 20px;
+}
+
+.sectionTitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.chartTypes {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 6px;
+}
+
+.chartTypeBtn {
+  padding: 8px 4px;
+  font-size: 12px;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: #555;
+}
+
+.chartTypeBtn:hover {
+  border-color: #5470c6;
+  color: #5470c6;
+}
+
+.chartTypeBtn.active {
+  background: #5470c6;
+  color: #fff;
+  border-color: #5470c6;
+}
+
+.select {
+  width: 100%;
+  padding: 8px 10px;
+  font-size: 13px;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  background: #fff;
+  color: #333;
+  cursor: pointer;
+  outline: none;
+}
+
+.select:focus {
+  border-color: #5470c6;
+}
+
+.dropZoneContainer {
+  margin-bottom: 10px;
+}
+
+.dropZoneLabel {
+  font-size: 12px;
+  color: #888;
+  margin-bottom: 4px;
+}
+
+.dropZone {
+  min-height: 40px;
+  border: 2px dashed #e0e0e0;
+  border-radius: 6px;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.dropZoneOver {
+  border-color: #5470c6;
+  background: rgba(84, 112, 198, 0.06);
+}
+
+.dropHint {
+  color: #ccc;
+  font-size: 12px;
+  width: 100%;
+  text-align: center;
+}
+
+.dropFields {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.dropField {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  background: #e8f0fe;
+  color: #5470c6;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.removeBtn {
+  border: none;
+  background: none;
+  color: #999;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 0;
+  line-height: 1;
+}
+
+.removeBtn:hover {
+  color: #e74c3c;
+}
